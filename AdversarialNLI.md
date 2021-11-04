@@ -32,7 +32,7 @@ Example 2:
 
 # Leaderboard
 
-- [https://leaderboard.allenai.org/anli/submissions/public](https://leaderboard.allenai.org/anli/submissions/public)
+- [https://github.com/facebookresearch/anli](https://github.com/facebookresearch/anli)
 
 # Code
 
@@ -42,7 +42,7 @@ Example 2:
 
 | Dataset      | Link                                                                                |
 | ------------ | ----------------------------------------------------------------------------------- |
-| v1.0.        | [Download](https://dl.fbaipublicfiles.com/anli/anli_v1.0.zip)                       |
+| v1.0         | [Download](https://dl.fbaipublicfiles.com/anli/anli_v1.0.zip)                       |
 
 # Publications
 
