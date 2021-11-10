@@ -7,8 +7,7 @@ Description.
 | Feature    | Description |
 | ---------- | ----------- |
 | Size       |             |
-| Collection |             |
-| ...        | ...         |
+| Created by |             |
 
 # Task examples
 
